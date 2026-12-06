@@ -1,0 +1,27 @@
+services:
+  niksms-connector:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${NIKSMS_CONNECTOR_IMAGE:-ghcr.io/kendez/niksms-connector:latest}
+    container_name: niksms-connector
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5080:5080"
+    volumes:
+      - niksms_connector_data:/data
+    environment:
+      - NIKSMS_CONNECTOR_DATA_DIR=/data
+      - ASPNETCORE_URLS=http://+:5080
+      # Optional: provide an explicit base64-encoded 32-byte key for secret encryption
+      # - NIKSMS_CONNECTOR_MASTER_KEY=
+      # Optional: set timezone for logs and scheduling
+      # - TZ=Asia/Tehran
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  niksms_connector_data:

@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+node_modules/
+dist/
+data/
+publish/
+artifacts/
+*.key
+*.log
+*.user
+*.suo
+*.db
+*.sqlite
+*.sqlite3
