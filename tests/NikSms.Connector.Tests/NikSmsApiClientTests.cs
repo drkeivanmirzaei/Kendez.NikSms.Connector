@@ -43,11 +43,13 @@ public sealed class NikSmsApiClientTests
         Assert.True(single.IsSuccess);
         Assert.Equal("/api/v1/web-service/sms/send/single", handler.LastUri!.AbsolutePath);
         Assert.DoesNotContain("SenderNumber", handler.LastBody, StringComparison.Ordinal);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
         Assert.Equal("op-123", single.Data!.OperationId);
 
         var otp = await client.SendOtpAsync(BaseUrl, new SingleSendRequest { ApiKey = "k", Phone = "09120000001", Message = "1234" });
         Assert.True(otp.IsSuccess);
         Assert.Equal("/api/v1/web-service/sms/send/otp", handler.LastUri!.AbsolutePath);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
 
         var grp = await client.SendGroupAsync(BaseUrl, new GroupSendRequest
         {
@@ -57,6 +59,7 @@ public sealed class NikSmsApiClientTests
         });
         Assert.True(grp.IsSuccess);
         Assert.Equal("/api/v1/web-service/sms/send/group", handler.LastUri!.AbsolutePath);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
 
         var ptp = await client.SendPtpAsync(BaseUrl, new PtpSendRequest
         {
@@ -65,6 +68,7 @@ public sealed class NikSmsApiClientTests
         });
         Assert.True(ptp.IsSuccess);
         Assert.Equal("/api/v1/web-service/sms/send/ptp", handler.LastUri!.AbsolutePath);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
     }
 
     [Fact]
@@ -87,15 +91,18 @@ public sealed class NikSmsApiClientTests
 
         var status = await client.GetSmsStatusAsync(BaseUrl, new SmsStatusBatchRequest { ApiKey = "k", MessageIds = ["m1", "m2"] });
         Assert.True(status.IsSuccess);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
         Assert.Equal(2, status.Data!.Count);
         Assert.Equal((byte)3, status.Data[0].Status);
 
         var credit = await client.GetCreditAsync(BaseUrl, "k");
         Assert.True(credit.IsSuccess);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
         Assert.Equal(2500000m, credit.Data!.Balance);
 
         var exp = await client.GetPanelExpireDateAsync(BaseUrl, "k");
         Assert.True(exp.IsSuccess);
+        Assert.Contains("\"ServiceType\":\"NiksmsConnector\"", handler.LastBody, StringComparison.Ordinal);
         Assert.Equal(2027, exp.Data!.ExpiresAt.Year);
     }
 

@@ -353,7 +353,7 @@ public sealed class NikSmsApiClient(HttpClient httpClient, IAdaptiveRateLimiter?
         }
     }
 
-    private sealed record WirePanelRequest(string ApiKey);
+    private sealed record WirePanelRequest(string ApiKey, string ServiceType = NikSmsApiDefaults.ServiceType);
 
     private sealed record WireOperationResult<T>
     {

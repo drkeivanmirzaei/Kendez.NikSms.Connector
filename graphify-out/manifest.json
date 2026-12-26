@@ -1,0 +1,557 @@
+{
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\Kendez.NikSms.Connector.sln": {
+    "mtime": 1796022078.2393901,
+    "ast_hash": "8ca46a22ad819f4889098ad4a8b16bca",
+    "semantic_hash": "8ca46a22ad819f4889098ad4a8b16bca"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\deploy\\linux\\install-linux.sh": {
+    "mtime": 1796559061.3317204,
+    "ast_hash": "c7e0d53f9c5b7a6a85e5ea77040b13c4",
+    "semantic_hash": "c7e0d53f9c5b7a6a85e5ea77040b13c4"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\deploy\\web\\install.ps1": {
+    "mtime": 1796545094.9562135,
+    "ast_hash": "1b3a0f63623f8e6e0ef0503dc3e6a96c",
+    "semantic_hash": "1b3a0f63623f8e6e0ef0503dc3e6a96c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\deploy\\web\\install.sh": {
+    "mtime": 1796545174.1554344,
+    "ast_hash": "e7ce30cc2ab7a50298ead19bbe41126c",
+    "semantic_hash": "e7ce30cc2ab7a50298ead19bbe41126c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\deploy\\windows\\install-windows.ps1": {
+    "mtime": 1796029782.9215243,
+    "ast_hash": "6e5d9fa1e532f0c5bfaeb2e7b866194c",
+    "semantic_hash": "6e5d9fa1e532f0c5bfaeb2e7b866194c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\deploy\\windows\\uninstall-windows.ps1": {
+    "mtime": 1796029800.98482,
+    "ast_hash": "25884dfed6f12cf1a2680db935ce4ad7",
+    "semantic_hash": "25884dfed6f12cf1a2680db935ce4ad7"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\scripts\\publish.ps1": {
+    "mtime": 1796547178.8732092,
+    "ast_hash": "40eb785924dda5a3269ad641674841de",
+    "semantic_hash": "40eb785924dda5a3269ad641674841de"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\scripts\\publish.sh": {
+    "mtime": 1796545174.1554344,
+    "ast_hash": "6f5a66de6069c2021e1744d5123c1e7c",
+    "semantic_hash": "6f5a66de6069c2021e1744d5123c1e7c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Configuration\\IConfigStore.cs": {
+    "mtime": 1796022281.1324594,
+    "ast_hash": "7dd066eff139df38bbbb7942e509acb6",
+    "semantic_hash": "7dd066eff139df38bbbb7942e509acb6"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Configuration\\JsonFileConfigStore.cs": {
+    "mtime": 1796022286.522823,
+    "ast_hash": "2fdde9658efd4d5deee9a542c99877f7",
+    "semantic_hash": "2fdde9658efd4d5deee9a542c99877f7"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Enums\\DatabaseEngine.cs": {
+    "mtime": 1796022111.3580716,
+    "ast_hash": "1239578ae296760042a4660896772292",
+    "semantic_hash": "1239578ae296760042a4660896772292"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Enums\\NikSmsDeliveryStatus.cs": {
+    "mtime": 1796022210.1366746,
+    "ast_hash": "cbe95fa9d3ca00fc2f3174f044a9786d",
+    "semantic_hash": "cbe95fa9d3ca00fc2f3174f044a9786d"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Enums\\OutboxState.cs": {
+    "mtime": 1796022109.2720857,
+    "ast_hash": "73341d5b5d96b5c43c4d50de7b3b9b75",
+    "semantic_hash": "73341d5b5d96b5c43c4d50de7b3b9b75"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Enums\\WorkerLane.cs": {
+    "mtime": 1796022114.0454938,
+    "ast_hash": "889dfbc4cffbd662ea3dae7d9df9428c",
+    "semantic_hash": "889dfbc4cffbd662ea3dae7d9df9428c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Enums\\WorkerRunState.cs": {
+    "mtime": 1796022132.119989,
+    "ast_hash": "fe950c8df34ef22a83d402d3af52c6ac",
+    "semantic_hash": "fe950c8df34ef22a83d402d3af52c6ac"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Logging\\ConnectorLoggerProvider.cs": {
+    "mtime": 1796022432.479957,
+    "ast_hash": "d6a920eaa41cb858fe3d08fc52dfe9a6",
+    "semantic_hash": "d6a920eaa41cb858fe3d08fc52dfe9a6"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Logging\\ILiveLogStore.cs": {
+    "mtime": 1796022359.3339293,
+    "ast_hash": "fd1a1827a0f05d1aeea8adf53f51f0c8",
+    "semantic_hash": "fd1a1827a0f05d1aeea8adf53f51f0c8"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Logging\\InMemoryLogRingBuffer.cs": {
+    "mtime": 1796022360.6466763,
+    "ast_hash": "5c289816b8dbf2ba1c19c64d1430e79b",
+    "semantic_hash": "5c289816b8dbf2ba1c19c64d1430e79b"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Logging\\LogEntry.cs": {
+    "mtime": 1796022356.4794233,
+    "ast_hash": "2769561b10757e86392c30ca8e11f81e",
+    "semantic_hash": "2769561b10757e86392c30ca8e11f81e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Logging\\SecretRedactor.cs": {
+    "mtime": 1796022358.0993478,
+    "ast_hash": "642b4c4f69331e6640a5cffd88b7a355",
+    "semantic_hash": "642b4c4f69331e6640a5cffd88b7a355"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Models\\ConnectorConfig.cs": {
+    "mtime": 1796556371.2085068,
+    "ast_hash": "0cd3e5b42655e2b6a75fd1201a4d1015",
+    "semantic_hash": "0cd3e5b42655e2b6a75fd1201a4d1015"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Models\\OutboxMessage.cs": {
+    "mtime": 1796022213.175686,
+    "ast_hash": "3df6d45adc5c2966b0750715c14b52ee",
+    "semantic_hash": "3df6d45adc5c2966b0750715c14b52ee"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\NikSms.Connector.Core.csproj": {
+    "mtime": 1796022224.4116044,
+    "ast_hash": "aaf5453e2d3d508217da14a665edf588",
+    "semantic_hash": "aaf5453e2d3d508217da14a665edf588"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Security\\AesGcmSecretProtector.cs": {
+    "mtime": 1796022494.9813106,
+    "ast_hash": "be20d8cf4dcfb68e33fcad61fd13e478",
+    "semantic_hash": "be20d8cf4dcfb68e33fcad61fd13e478"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Security\\ISecretProtector.cs": {
+    "mtime": 1796022268.3274348,
+    "ast_hash": "9a41489f9d74d847e32794232691a574",
+    "semantic_hash": "9a41489f9d74d847e32794232691a574"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Core\\Security\\PasswordHasher.cs": {
+    "mtime": 1796022277.6884372,
+    "ast_hash": "fe9ea7f544eda2b013300491ed7ad483",
+    "semantic_hash": "fe9ea7f544eda2b013300491ed7ad483"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Abstractions\\IDbDialect.cs": {
+    "mtime": 1796022877.834494,
+    "ast_hash": "bef2bfdd9709403fa1c73cec83cedc04",
+    "semantic_hash": "bef2bfdd9709403fa1c73cec83cedc04"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Abstractions\\IOutboxRepository.cs": {
+    "mtime": 1796022880.3389337,
+    "ast_hash": "07f2de919db5e810bb9dce127dd3bbdd",
+    "semantic_hash": "07f2de919db5e810bb9dce127dd3bbdd"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\DbDialectBase.cs": {
+    "mtime": 1796022963.081821,
+    "ast_hash": "a772a4db21409d9ac30a91ad044a8774",
+    "semantic_hash": "a772a4db21409d9ac30a91ad044a8774"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\DbDialectFactory.cs": {
+    "mtime": 1796023056.6949112,
+    "ast_hash": "fdfa25c8eeaa6d017617c97da91e0b8a",
+    "semantic_hash": "fdfa25c8eeaa6d017617c97da91e0b8a"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\MySqlDialect.cs": {
+    "mtime": 1796024523.764451,
+    "ast_hash": "11b91ece8ae1523eb0c2a7a955dc7a6e",
+    "semantic_hash": "11b91ece8ae1523eb0c2a7a955dc7a6e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\OracleDialect.cs": {
+    "mtime": 1796024525.006001,
+    "ast_hash": "e55f3132c1f50751df2cc3e38a73bf51",
+    "semantic_hash": "e55f3132c1f50751df2cc3e38a73bf51"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\PostgreSqlDialect.cs": {
+    "mtime": 1796024522.8349526,
+    "ast_hash": "44bc0d63123001d18a847c6693c4053a",
+    "semantic_hash": "44bc0d63123001d18a847c6693c4053a"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\SqlServerDialect.cs": {
+    "mtime": 1796559000.8663526,
+    "ast_hash": "bd43fea8fbc2e6b5598391823e775191",
+    "semantic_hash": "bd43fea8fbc2e6b5598391823e775191"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Dialects\\SqliteDialect.cs": {
+    "mtime": 1796024526.2922473,
+    "ast_hash": "688a3b7cef5172ceaa2103b56c070964",
+    "semantic_hash": "688a3b7cef5172ceaa2103b56c070964"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Models\\OutboxRepositoryModels.cs": {
+    "mtime": 1796022875.4135542,
+    "ast_hash": "76979b36b1d953bfd82da43608b22283",
+    "semantic_hash": "76979b36b1d953bfd82da43608b22283"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\NikSms.Connector.Data.csproj": {
+    "mtime": 1796023104.7752185,
+    "ast_hash": "90aff8d2190207c9872647b482699dcf",
+    "semantic_hash": "90aff8d2190207c9872647b482699dcf"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Repositories\\IOutboxRepositoryFactory.cs": {
+    "mtime": 1796023176.587626,
+    "ast_hash": "11809bd957cc0d41d8f3fde996f171b9",
+    "semantic_hash": "11809bd957cc0d41d8f3fde996f171b9"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Repositories\\OutboxRepository.cs": {
+    "mtime": 1796023174.098555,
+    "ast_hash": "ddc7a0952cad78950cc0dde8ae3607a5",
+    "semantic_hash": "ddc7a0952cad78950cc0dde8ae3607a5"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Repositories\\OutboxRepositoryFactory.cs": {
+    "mtime": 1796023179.2780223,
+    "ast_hash": "65a605577eb9a2cbb06d86d20d3daa32",
+    "semantic_hash": "65a605577eb9a2cbb06d86d20d3daa32"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Data\\Sql\\SqlIdentifierGuard.cs": {
+    "mtime": 1796022873.2881572,
+    "ast_hash": "bfe1856c88bf3d8f8abbbe7869887bac",
+    "semantic_hash": "bfe1856c88bf3d8f8abbbe7869887bac"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Api\\ApiDtos.cs": {
+    "mtime": 1796025036.8861513,
+    "ast_hash": "b646d7104bd095b5be0aca38b6d8a3c0",
+    "semantic_hash": "b646d7104bd095b5be0aca38b6d8a3c0"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Api\\AuthEndpoints.cs": {
+    "mtime": 1796025041.939586,
+    "ast_hash": "2c3b1abd3e200efea898761783d88cbc",
+    "semantic_hash": "2c3b1abd3e200efea898761783d88cbc"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Api\\DashboardAndWorkerEndpoints.cs": {
+    "mtime": 1796025105.6035786,
+    "ast_hash": "9aa7be82d507658baf72caf98445f3f2",
+    "semantic_hash": "9aa7be82d507658baf72caf98445f3f2"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Api\\MessagesAndDiagnosticsEndpoints.cs": {
+    "mtime": 1796025170.5703583,
+    "ast_hash": "adca0cccd6edbd2ae5848e24268d4aa5",
+    "semantic_hash": "adca0cccd6edbd2ae5848e24268d4aa5"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Api\\SetupEndpoints.cs": {
+    "mtime": 1796025044.0178633,
+    "ast_hash": "80c6b0b0ef825898a76c2b44a48c926e",
+    "semantic_hash": "80c6b0b0ef825898a76c2b44a48c926e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\NikSms.Connector.Host.csproj": {
+    "mtime": 1796545328.1455214,
+    "ast_hash": "08422082a81901ad36f1680d1b1c38a9",
+    "semantic_hash": "08422082a81901ad36f1680d1b1c38a9"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Program.cs": {
+    "mtime": 1796218653.9403346,
+    "ast_hash": "f2f798c4c24451dca6c4fbcd42977872",
+    "semantic_hash": "f2f798c4c24451dca6c4fbcd42977872"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Properties\\launchSettings.json": {
+    "mtime": 1796022073.4861965,
+    "ast_hash": "f6dc285e8c67b37bc37a7398723764b3",
+    "semantic_hash": "f6dc285e8c67b37bc37a7398723764b3"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Security\\AdminAuthEndpointFilter.cs": {
+    "mtime": 1796024965.7449968,
+    "ast_hash": "fe53eeb96520ae92915c2691d3ab374c",
+    "semantic_hash": "fe53eeb96520ae92915c2691d3ab374c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Security\\AdminSessionService.cs": {
+    "mtime": 1796024963.8261104,
+    "ast_hash": "7a6ed154b3bd506f12fe84f89a09ef3b",
+    "semantic_hash": "7a6ed154b3bd506f12fe84f89a09ef3b"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Batching\\SmartBatchCoalescer.cs": {
+    "mtime": 1796556371.3124206,
+    "ast_hash": "ffd7c02ccf1abea4ee76801fca2023b4",
+    "semantic_hash": "ffd7c02ccf1abea4ee76801fca2023b4"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\ConnectorWorkersHostedService.cs": {
+    "mtime": 1796024275.5769167,
+    "ast_hash": "ef4218279d8d3126f01caed227bb22ab",
+    "semantic_hash": "ef4218279d8d3126f01caed227bb22ab"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Orchestration\\ConnectorRuntimeContext.cs": {
+    "mtime": 1796024107.608243,
+    "ast_hash": "d290b643e3f931cbfaaf961bd6c42c4d",
+    "semantic_hash": "d290b643e3f931cbfaaf961bd6c42c4d"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Orchestration\\RuntimeMetricsTracker.cs": {
+    "mtime": 1796024103.0515642,
+    "ast_hash": "9436e090b8d587aaa411280e3d2d451e",
+    "semantic_hash": "9436e090b8d587aaa411280e3d2d451e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Orchestration\\WorkerOrchestrator.cs": {
+    "mtime": 1796024097.842585,
+    "ast_hash": "49d20a874086929e8803cec309a4cfea",
+    "semantic_hash": "49d20a874086929e8803cec309a4cfea"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Processors\\BulkSendProcessor.cs": {
+    "mtime": 1796024200.792516,
+    "ast_hash": "350fe0b1ab7e92d0c592b23ce24e4e24",
+    "semantic_hash": "350fe0b1ab7e92d0c592b23ce24e4e24"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Processors\\DeliverySyncProcessor.cs": {
+    "mtime": 1796024272.282124,
+    "ast_hash": "068df39ebbf560b71b2c3ba92577ddbe",
+    "semantic_hash": "068df39ebbf560b71b2c3ba92577ddbe"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Processors\\LeaseRecoveryProcessor.cs": {
+    "mtime": 1796024270.2641358,
+    "ast_hash": "7a3f858787b909175c2ba863ae3f0d44",
+    "semantic_hash": "7a3f858787b909175c2ba863ae3f0d44"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Processors\\OtpSendProcessor.cs": {
+    "mtime": 1796024196.5951464,
+    "ast_hash": "a866505f1e4f3a53e0ee6e0a90af0544",
+    "semantic_hash": "a866505f1e4f3a53e0ee6e0a90af0544"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\Workers\\Processors\\SendOutcomeHelper.cs": {
+    "mtime": 1796024192.5257142,
+    "ast_hash": "5f3457512d6669bd6d36d29c2a1b492e",
+    "semantic_hash": "5f3457512d6669bd6d36d29c2a1b492e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\appsettings.Development.json": {
+    "mtime": 1796022073.4628716,
+    "ast_hash": "804b473502a4c415cf75db61c56c32aa",
+    "semantic_hash": "804b473502a4c415cf75db61c56c32aa"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\appsettings.json": {
+    "mtime": 1796022073.471871,
+    "ast_hash": "f7e65dde4e5533740a0d57ac9355c0e8",
+    "semantic_hash": "f7e65dde4e5533740a0d57ac9355c0e8"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Host\\wwwroot\\assets\\index-6uE4_yU9.js": {
+    "mtime": 1796556407.22699,
+    "ast_hash": "83c4c2623f3e6613f20ce8853f57f66e",
+    "semantic_hash": "83c4c2623f3e6613f20ce8853f57f66e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Abstractions\\INikSmsApiClient.cs": {
+    "mtime": 1796023836.701431,
+    "ast_hash": "6e2712c0199ccd15c7cdfcac14429783",
+    "semantic_hash": "6e2712c0199ccd15c7cdfcac14429783"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Client\\NikSmsApiClient.cs": {
+    "mtime": 1796023840.6326408,
+    "ast_hash": "0768ce42d8fc394d9be566febaca1a3a",
+    "semantic_hash": "0768ce42d8fc394d9be566febaca1a3a"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Models\\NikSmsApiModels.cs": {
+    "mtime": 1796023708.9350529,
+    "ast_hash": "5427ba498408873417ab6b1418a7eb63",
+    "semantic_hash": "5427ba498408873417ab6b1418a7eb63"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Models\\NikSmsProtocolEnums.cs": {
+    "mtime": 1796023705.6451476,
+    "ast_hash": "a18bc9529a211502d60a9cac352c8306",
+    "semantic_hash": "a18bc9529a211502d60a9cac352c8306"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\NikSms.Connector.NikSmsClient.csproj": {
+    "mtime": 1796023768.8005764,
+    "ast_hash": "e4c8f01323eb1a549dfa81022af98655",
+    "semantic_hash": "e4c8f01323eb1a549dfa81022af98655"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\RateLimiting\\AdaptiveRateLimiter.cs": {
+    "mtime": 1796023771.8909354,
+    "ast_hash": "5bed91e313c6794e6176a57a612db905",
+    "semantic_hash": "5bed91e313c6794e6176a57a612db905"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\RateLimiting\\IAdaptiveRateLimiter.cs": {
+    "mtime": 1796023770.2002199,
+    "ast_hash": "895393c574d5bbcc0d6a3d9c20ca8eb8",
+    "semantic_hash": "895393c574d5bbcc0d6a3d9c20ca8eb8"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Resilience\\AccountCircuitBreaker.cs": {
+    "mtime": 1796023774.0286078,
+    "ast_hash": "fa30dabce29c9bd51fb70dbfd2eaa2ee",
+    "semantic_hash": "fa30dabce29c9bd51fb70dbfd2eaa2ee"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Validation\\PhoneNumberValidator.cs": {
+    "mtime": 1796023710.99018,
+    "ast_hash": "15a830744d2b9bfbd89e0a10949cc248",
+    "semantic_hash": "15a830744d2b9bfbd89e0a10949cc248"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.NikSmsClient\\Validation\\SenderNumberResolver.cs": {
+    "mtime": 1796023712.547924,
+    "ast_hash": "460da8d779909b9a166140e0c74153d5",
+    "semantic_hash": "460da8d779909b9a166140e0c74153d5"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\package.json": {
+    "mtime": 1796025467.157727,
+    "ast_hash": "42d76e72ed6d72319c14ee8716825cd8",
+    "semantic_hash": "42d76e72ed6d72319c14ee8716825cd8"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\App.tsx": {
+    "mtime": 1796025640.9701748,
+    "ast_hash": "a020bf2dd43bf567e1576bccb18693e0",
+    "semantic_hash": "a020bf2dd43bf567e1576bccb18693e0"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\api\\client.ts": {
+    "mtime": 1796025479.3702576,
+    "ast_hash": "2b665fc6321f633a17b2e047ee14eaa9",
+    "semantic_hash": "2b665fc6321f633a17b2e047ee14eaa9"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\components\\Layout.tsx": {
+    "mtime": 1796133795.2913668,
+    "ast_hash": "1a9437d249d595d8d7382ecabd3349fb",
+    "semantic_hash": "1a9437d249d595d8d7382ecabd3349fb"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\components\\NikSmsBrandLogo.tsx": {
+    "mtime": 1796133794.0088873,
+    "ast_hash": "a2cb26c0c49ed42d27ca8f2b1f4dc07c",
+    "semantic_hash": "a2cb26c0c49ed42d27ca8f2b1f4dc07c"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\i18n\\translations.ts": {
+    "mtime": 1796556371.8465178,
+    "ast_hash": "e8a077a79a7381a8f358cc901517c7a9",
+    "semantic_hash": "e8a077a79a7381a8f358cc901517c7a9"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\main.tsx": {
+    "mtime": 1796025643.5719254,
+    "ast_hash": "ebe247e4a3ffc5f0b6c24b495d505aad",
+    "semantic_hash": "ebe247e4a3ffc5f0b6c24b495d505aad"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\DashboardPage.tsx": {
+    "mtime": 1796543650.3529832,
+    "ast_hash": "7c8c4ba03b470b18e82b1f6e302b7329",
+    "semantic_hash": "7c8c4ba03b470b18e82b1f6e302b7329"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\LoginPage.tsx": {
+    "mtime": 1796133881.362424,
+    "ast_hash": "b3f9065205c9fd11fb9a934d2251a4b5",
+    "semantic_hash": "b3f9065205c9fd11fb9a934d2251a4b5"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\LogsPage.tsx": {
+    "mtime": 1796134203.3735669,
+    "ast_hash": "5557e999ae1c853f6bbd9bdbbf96709d",
+    "semantic_hash": "5557e999ae1c853f6bbd9bdbbf96709d"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\MessagesPage.tsx": {
+    "mtime": 1796134077.722729,
+    "ast_hash": "db71e0f68b13c9bc7ab0ea539bb4b9f6",
+    "semantic_hash": "db71e0f68b13c9bc7ab0ea539bb4b9f6"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\SettingsPage.tsx": {
+    "mtime": 1796556371.6345387,
+    "ast_hash": "5a5488b133af75d13f277f9babfe833e",
+    "semantic_hash": "5a5488b133af75d13f277f9babfe833e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\SetupWizardPage.tsx": {
+    "mtime": 1796134208.382152,
+    "ast_hash": "1c2f4a3be6d56a59dedf5bfda369b494",
+    "semantic_hash": "1c2f4a3be6d56a59dedf5bfda369b494"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\pages\\SqlTransparencyPage.tsx": {
+    "mtime": 1796134198.559031,
+    "ast_hash": "12b12c1686d0906824a7c01d5a096b3f",
+    "semantic_hash": "12b12c1686d0906824a7c01d5a096b3f"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\src\\vite-env.d.ts": {
+    "mtime": 1796133769.2090156,
+    "ast_hash": "0352474ba2918efe13895edbc3780d94",
+    "semantic_hash": "0352474ba2918efe13895edbc3780d94"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\tsconfig.json": {
+    "mtime": 1796025472.1300764,
+    "ast_hash": "aadb02862344095776d7990d64a854c1",
+    "semantic_hash": "aadb02862344095776d7990d64a854c1"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\src\\NikSms.Connector.Web\\vite.config.ts": {
+    "mtime": 1796025468.2646854,
+    "ast_hash": "e3e080b810b2c33d87d1b5a15d2239a1",
+    "semantic_hash": "e3e080b810b2c33d87d1b5a15d2239a1"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\AdaptiveRateLimiterAndCircuitBreakerTests.cs": {
+    "mtime": 1796023897.0013256,
+    "ast_hash": "ef2507925139edbc2b06bf2a9d92cbd7",
+    "semantic_hash": "ef2507925139edbc2b06bf2a9d92cbd7"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\AdminApiIntegrationTests.cs": {
+    "mtime": 1796119009.5759187,
+    "ast_hash": "949f3fb7b6736780d7aa29f411a21161",
+    "semantic_hash": "949f3fb7b6736780d7aa29f411a21161"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\ConcurrencyAndLoadTests.cs": {
+    "mtime": 1796118920.3785832,
+    "ast_hash": "425d37c85e5c68e5c16999f89f26ccb4",
+    "semantic_hash": "425d37c85e5c68e5c16999f89f26ccb4"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\DeliveryStatusTests.cs": {
+    "mtime": 1796022395.8552737,
+    "ast_hash": "a7f3fede3c0d4a1fb98a227047e3a62b",
+    "semantic_hash": "a7f3fede3c0d4a1fb98a227047e3a62b"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\DialectContractAndSecurityTests.cs": {
+    "mtime": 1796119144.1253872,
+    "ast_hash": "30fc03169c71f704b1da88f1ae3325f0",
+    "semantic_hash": "30fc03169c71f704b1da88f1ae3325f0"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\DialectScriptGeneratorTests.cs": {
+    "mtime": 1796032326.1595643,
+    "ast_hash": "5b048eec7d7d48c47e904a46237c11f0",
+    "semantic_hash": "5b048eec7d7d48c47e904a46237c11f0"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\EndToEndPipelineTests.cs": {
+    "mtime": 1796119012.9073462,
+    "ast_hash": "2c0a53b9a66b7b86dc73bdc76d0701f2",
+    "semantic_hash": "2c0a53b9a66b7b86dc73bdc76d0701f2"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\JsonFileConfigStoreTests.cs": {
+    "mtime": 1796556371.527235,
+    "ast_hash": "55900c2d7b8ce7e6c9c7fc55dcfe2472",
+    "semantic_hash": "55900c2d7b8ce7e6c9c7fc55dcfe2472"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\LogRingBufferAndRedactorTests.cs": {
+    "mtime": 1796022393.3609228,
+    "ast_hash": "c1999c70618cc88334c8041ebafedd09",
+    "semantic_hash": "c1999c70618cc88334c8041ebafedd09"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\NikSms.Connector.Tests.csproj": {
+    "mtime": 1796024961.907269,
+    "ast_hash": "444efc5027b288eb98e1bc5ed8e3d32f",
+    "semantic_hash": "444efc5027b288eb98e1bc5ed8e3d32f"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\NikSmsApiClientTests.cs": {
+    "mtime": 1796023900.2780447,
+    "ast_hash": "52c6c23bbe381d9fe14d38337c9ce76f",
+    "semantic_hash": "52c6c23bbe381d9fe14d38337c9ce76f"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\PasswordHasherTests.cs": {
+    "mtime": 1796022389.836699,
+    "ast_hash": "fdcf536acbf7102362bb63fc8f1992ed",
+    "semantic_hash": "fdcf536acbf7102362bb63fc8f1992ed"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\PhoneNumberValidatorTests.cs": {
+    "mtime": 1796023894.1332815,
+    "ast_hash": "872548e93bc953523ce21daface31ced",
+    "semantic_hash": "872548e93bc953523ce21daface31ced"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\SecretProtectorTests.cs": {
+    "mtime": 1796022388.1858966,
+    "ast_hash": "7b973af029ce0461fe949cc569b142ee",
+    "semantic_hash": "7b973af029ce0461fe949cc569b142ee"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\SmartBatchCoalescerTests.cs": {
+    "mtime": 1796024345.4800053,
+    "ast_hash": "8c173a704a586a98d061a29de94139d5",
+    "semantic_hash": "8c173a704a586a98d061a29de94139d5"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\SqlIdentifierGuardTests.cs": {
+    "mtime": 1796023235.1059432,
+    "ast_hash": "a3f0df1f1d5ff98f54a378a09eda7f97",
+    "semantic_hash": "a3f0df1f1d5ff98f54a378a09eda7f97"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\SqlServerDialectTests.cs": {
+    "mtime": 1796559000.9801672,
+    "ast_hash": "272ae8ccc927749baee41dd4f4e3059e",
+    "semantic_hash": "272ae8ccc927749baee41dd4f4e3059e"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\SqliteOutboxRepositoryTests.cs": {
+    "mtime": 1796023239.5340998,
+    "ast_hash": "cdb87b873dfa2711135e780522be1565",
+    "semantic_hash": "cdb87b873dfa2711135e780522be1565"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\WorkerOrchestratorTests.cs": {
+    "mtime": 1796024347.5242286,
+    "ast_hash": "f8224091f058ec288ea5e7f48944d6e4",
+    "semantic_hash": "f8224091f058ec288ea5e7f48944d6e4"
+  },
+  "D:\\Data\\NetCoreProjects\\Kendez.NikSms.Connector\\tests\\NikSms.Connector.Tests\\WorkerProcessorsIntegrationTests.cs": {
+    "mtime": 1796024350.321422,
+    "ast_hash": "0875de7ef34d05e37eee1912034618f8",
+    "semantic_hash": "0875de7ef34d05e37eee1912034618f8"
+  }
+}

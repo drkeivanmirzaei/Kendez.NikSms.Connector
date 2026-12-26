@@ -2,6 +2,11 @@ using System.Text.Json.Serialization;
 
 namespace NikSms.Connector.NikSmsClient.Models;
 
+public static class NikSmsApiDefaults
+{
+    public const string ServiceType = "NiksmsConnector";
+}
+
 public sealed record SingleSendRequest
 {
     public string ApiKey { get; init; } = string.Empty;
@@ -16,6 +21,7 @@ public sealed record SingleSendRequest
     public string? MessageId { get; init; }
     public string Message { get; init; } = string.Empty;
     public byte SendType { get; init; } = 1;
+    public string ServiceType { get; init; } = NikSmsApiDefaults.ServiceType;
 }
 
 public sealed record GroupRecipientItem
@@ -37,6 +43,7 @@ public sealed record GroupSendRequest
 
     public IReadOnlyList<GroupRecipientItem> Recipients { get; init; } = [];
     public byte SendType { get; init; } = 1;
+    public string ServiceType { get; init; } = NikSmsApiDefaults.ServiceType;
 }
 
 public sealed record PtpRecipientItem
@@ -58,12 +65,14 @@ public sealed record PtpSendRequest
 
     public IReadOnlyList<PtpRecipientItem> Recipients { get; init; } = [];
     public byte SendType { get; init; } = 1;
+    public string ServiceType { get; init; } = NikSmsApiDefaults.ServiceType;
 }
 
 public sealed record SmsStatusBatchRequest
 {
     public string ApiKey { get; init; } = string.Empty;
     public IReadOnlyList<string> MessageIds { get; init; } = [];
+    public string ServiceType { get; init; } = NikSmsApiDefaults.ServiceType;
 }
 
 public sealed record NikSmsSendResult(

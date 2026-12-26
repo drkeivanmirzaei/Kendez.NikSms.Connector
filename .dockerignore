@@ -1,9 +1,9 @@
-bin/
-obj/
+**/bin
+**/obj
 artifacts/
 publish/
 data/
-node_modules/
+**/node_modules
 src/NikSms.Connector.Web/dist/
 .git/
 .vs/
