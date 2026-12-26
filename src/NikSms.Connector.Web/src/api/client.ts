@@ -158,6 +158,7 @@ export interface SqlTransparencySnapshot {
 export interface RedactedSettingsResponse {
   isSetupCompleted: boolean;
   uiLanguage: 'fa' | 'en';
+  adminUsername: string;
   apiBaseUrl: string;
   hasApiKey: boolean;
   maskedApiKey: string;
@@ -168,6 +169,38 @@ export interface RedactedSettingsResponse {
   schemaName: string;
   tableName: string;
   workers: WorkerSettings;
+}
+
+export interface RecoveryOptionsResponse {
+  fileRecoveryAvailable: boolean;
+  otpAvailable: boolean;
+  maskedPhone?: string | null;
+}
+
+export interface RecoveryRequestResponse {
+  success: boolean;
+  method: string;
+  recoveryFilePath?: string | null;
+  maskedPhone?: string | null;
+  expiresInSeconds: number;
+  errorMessage?: string | null;
+}
+
+export interface UpdateCheckResponse {
+  currentVersion: string;
+  latestVersion?: string | null;
+  updateAvailable: boolean;
+  canAutoUpdate: boolean;
+  runtimeMode: string;
+  runtimeIdentifier?: string | null;
+  releaseNotesUrl?: string | null;
+  errorMessage?: string | null;
+}
+
+export interface UpdateApplyResponse {
+  started: boolean;
+  targetVersion: string;
+  message: string;
 }
 
 export interface LogEntry {
@@ -228,11 +261,22 @@ export const api = {
       method: 'POST',
       body: JSON.stringify({ currentPassword, newPassword })
     }),
+  recoveryOptions: () => requestJson<RecoveryOptionsResponse>('/api/auth/recovery/options'),
+  requestRecoveryCode: (method: 'file' | 'otp') =>
+    requestJson<RecoveryRequestResponse>('/api/auth/recovery/request', {
+      method: 'POST',
+      body: JSON.stringify({ method })
+    }),
+  confirmRecoveryReset: (method: 'file' | 'otp', code: string, newPassword: string) =>
+    requestJson<{ success: boolean }>('/api/auth/recovery/confirm', {
+      method: 'POST',
+      body: JSON.stringify({ method, code, newPassword })
+    }),
 
-  initAdmin: (password: string, uiLanguage: 'fa' | 'en') =>
+  initAdmin: (password: string, uiLanguage: 'fa' | 'en', adminUsername?: string) =>
     requestJson<AuthStatusResponse>('/api/setup/init-admin', {
       method: 'POST',
-      body: JSON.stringify({ password, uiLanguage })
+      body: JSON.stringify({ password, uiLanguage, adminUsername: adminUsername || undefined })
     }),
   testNikSms: (apiBaseUrl: string, apiKey: string) =>
     requestJson<TestNikSmsResponse>('/api/setup/test-niksms', {
@@ -349,5 +393,7 @@ export const api = {
       body: JSON.stringify(payload)
     }),
   getLogs: (maxCount = 200, minLevel = 'Information') =>
-    requestJson<LogEntry[]>(`/api/admin/logs?maxCount=${maxCount}&minLevel=${encodeURIComponent(minLevel)}`)
+    requestJson<LogEntry[]>(`/api/admin/logs?maxCount=${maxCount}&minLevel=${encodeURIComponent(minLevel)}`),
+  checkUpdate: () => requestJson<UpdateCheckResponse>('/api/admin/update/check'),
+  applyUpdate: () => requestJson<UpdateApplyResponse>('/api/admin/update/apply', { method: 'POST' })
 };

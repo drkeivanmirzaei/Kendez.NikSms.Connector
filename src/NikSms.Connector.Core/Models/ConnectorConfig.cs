@@ -9,6 +9,7 @@ public sealed class ConnectorConfig
 {
     public bool IsSetupCompleted { get; set; }
     public string UiLanguage { get; set; } = "fa";
+    public string AdminUsername { get; set; } = string.Empty;
     public string AdminPasswordHash { get; set; } = string.Empty;
     public NikSmsSettings NikSms { get; set; } = new();
     public DatabaseSettings Database { get; set; } = new();

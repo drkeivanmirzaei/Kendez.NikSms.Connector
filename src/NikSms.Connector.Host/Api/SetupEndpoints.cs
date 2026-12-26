@@ -41,6 +41,8 @@ public static class SetupEndpoints
             {
                 c.AdminPasswordHash = PasswordHasher.Hash(request.Password);
                 c.UiLanguage = lang;
+                if (!string.IsNullOrWhiteSpace(request.AdminUsername))
+                    c.AdminUsername = request.AdminUsername.Trim();
                 return c;
             }, ct).ConfigureAwait(false);
 
@@ -172,6 +174,7 @@ public static class SetupEndpoints
             CompleteSetupRequest request,
             IConfigStore configStore,
             ISecretProtector secretProtector,
+            IOutboxRepositoryFactory repoFactory,
             ConnectorRuntimeContext runtimeContext,
             IAdaptiveRateLimiter rateLimiter,
             AccountCircuitBreaker circuitBreaker,
@@ -194,6 +197,33 @@ public static class SetupEndpoints
                 return Results.BadRequest(new { error = "ApiKey is required." });
             if (string.IsNullOrWhiteSpace(plainConn))
                 return Results.BadRequest(new { error = "Database connection string is required." });
+
+            var repo = repoFactory.Create(request.Engine, plainConn, schema, table);
+            var connResult = await repo.TestConnectionAsync(ct).ConfigureAwait(false);
+            if (!connResult.Success)
+            {
+                return Results.BadRequest(new
+                {
+                    error = $"Database connection failed: {connResult.ErrorMessage ?? "Unable to connect to database."}"
+                });
+            }
+
+            var permResult = await repo.VerifyTablePermissionsAsync(ct).ConfigureAwait(false);
+            if (!permResult.TableExists)
+            {
+                return Results.BadRequest(new
+                {
+                    error = $"Outbox table '{(string.IsNullOrWhiteSpace(schema) ? table : $"{schema}.{table}")}' does not exist in the target database. Create the table first in Step 4."
+                });
+            }
+
+            if (!permResult.IsReadyForRuntime)
+            {
+                return Results.BadRequest(new
+                {
+                    error = permResult.ErrorMessage ?? "Outbox table permissions (SELECT/UPDATE) are not ready for runtime."
+                });
+            }
 
             var saved = await configStore.UpdateAsync(c =>
             {
@@ -289,6 +319,7 @@ internal static class SettingsRedactionHelper
         return new RedactedSettingsResponse(
             cfg.IsSetupCompleted,
             cfg.UiLanguage,
+            cfg.AdminUsername,
             cfg.NikSms.ApiBaseUrl,
             !string.IsNullOrEmpty(plainApiKey),
             masked,

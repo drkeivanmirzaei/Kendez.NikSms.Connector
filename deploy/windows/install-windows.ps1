@@ -5,7 +5,8 @@ param(
     [string]$InstallDir = "C:\Program Files\NikSmsConnector",
     [string]$DataDir = "C:\ProgramData\NikSmsConnector",
     [string]$BindUrl = "http://127.0.0.1:5080",
-    [string]$ServiceName = "NikSmsConnector"
+    [string]$ServiceName = "NikSmsConnector",
+    [switch]$NoBrowser
 )
 
 $ErrorActionPreference = "Stop"
@@ -78,3 +79,13 @@ else {
 
 Write-Host "    Management Panel: $BindUrl" -ForegroundColor White
 Write-Host "    Data Directory:   $DataDir" -ForegroundColor White
+
+if ($ready -and -not $NoBrowser -and [Environment]::UserInteractive) {
+    $panelUrl = $BindUrl -replace '^(https?://)(0\.0\.0\.0|\*|\[::\]|::)(?=[:/]|$)', '${1}127.0.0.1'
+    try {
+        Start-Process $panelUrl | Out-Null
+    }
+    catch {
+        Write-Warning "Could not open browser automatically. Please open $panelUrl manually."
+    }
+}

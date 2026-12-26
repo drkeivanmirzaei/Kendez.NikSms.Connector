@@ -7,7 +7,8 @@ param(
     [string]$ServiceName = "NikSmsConnector",
     [string]$BaseUrl = $(if ($env:NIKSMS_BASE_URL) { $env:NIKSMS_BASE_URL } else { "https://webservice.niksms.com/connector" }),
     [switch]$Uninstall,
-    [switch]$PurgeData
+    [switch]$PurgeData,
+    [switch]$NoBrowser
 )
 
 $ErrorActionPreference = "Stop"
@@ -98,11 +99,32 @@ try {
         throw "install-windows.ps1 not found inside $archiveName."
     }
 
-    & $innerInstaller `
-        -InstallDir $InstallDir `
-        -DataDir $DataDir `
-        -BindUrl $BindUrl `
-        -ServiceName $ServiceName
+    $innerParams = @{
+        InstallDir  = $InstallDir
+        DataDir     = $DataDir
+        BindUrl     = $BindUrl
+        ServiceName = $ServiceName
+    }
+    $innerSupportsNoBrowser = (Get-Command $innerInstaller).Parameters.ContainsKey('NoBrowser')
+    if ($innerSupportsNoBrowser -and $NoBrowser) {
+        $innerParams['NoBrowser'] = $true
+    }
+
+    & $innerInstaller @innerParams
+
+    if (-not $innerSupportsNoBrowser -and -not $NoBrowser -and [Environment]::UserInteractive) {
+        $panelUrl = $BindUrl -replace '^(https?://)(0\.0\.0\.0|\*|\[::\]|::)(?=[:/]|$)', '${1}127.0.0.1'
+        $healthUrl = "$($panelUrl.TrimEnd('/'))/healthz"
+        try {
+            $resp = Invoke-WebRequest -Uri $healthUrl -UseBasicParsing -TimeoutSec 2
+            if ($resp.StatusCode -eq 200) {
+                Start-Process $panelUrl | Out-Null
+            }
+        }
+        catch {
+            Write-Warning "Could not open browser automatically. Please open $panelUrl manually."
+        }
+    }
 }
 finally {
     if (Test-Path $tempDir) {

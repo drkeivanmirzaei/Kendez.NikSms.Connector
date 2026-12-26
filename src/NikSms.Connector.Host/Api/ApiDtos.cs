@@ -18,7 +18,26 @@ public sealed record LoginRequest(string Password);
 
 public sealed record ChangePasswordRequest(string CurrentPassword, string NewPassword);
 
-public sealed record InitAdminRequest(string Password, string UiLanguage = "fa");
+public sealed record InitAdminRequest(string Password, string UiLanguage = "fa", string? AdminUsername = null);
+
+public sealed record RecoveryRequestCodeRequest(string Method);
+
+public sealed record RecoveryConfirmRequest(string Method, string Code, string NewPassword);
+
+public sealed record UpdateCheckResponse(
+    string CurrentVersion,
+    string? LatestVersion,
+    bool UpdateAvailable,
+    bool CanAutoUpdate,
+    string RuntimeMode,
+    string? RuntimeIdentifier,
+    string? ReleaseNotesUrl,
+    string? ErrorMessage);
+
+public sealed record UpdateApplyResponse(
+    bool Started,
+    string TargetVersion,
+    string Message);
 
 public sealed record TestNikSmsRequest(string? ApiBaseUrl, string? ApiKey);
 
@@ -86,6 +105,7 @@ public sealed record TestSmsResponse(
 public sealed record RedactedSettingsResponse(
     bool IsSetupCompleted,
     string UiLanguage,
+    string AdminUsername,
     string ApiBaseUrl,
     bool HasApiKey,
     string MaskedApiKey,
@@ -99,6 +119,7 @@ public sealed record RedactedSettingsResponse(
 
 public sealed record UpdateSettingsRequest(
     string? UiLanguage,
+    string? AdminUsername,
     string? ApiBaseUrl,
     string? ApiKey,
     string? DefaultSenderNumber,

@@ -59,6 +59,7 @@ export function SetupWizardPage({ lang, onChangeLang, hasAdminPassword, onComple
   // Step 1
   const [password, setPassword] = React.useState('');
   const [confirmPassword, setConfirmPassword] = React.useState('');
+  const [adminUsername, setAdminUsername] = React.useState('');
 
   // Step 2
   const [apiBaseUrl, setApiBaseUrl] = React.useState('https://webservice.niksms.com');
@@ -122,7 +123,7 @@ export function SetupWizardPage({ lang, onChangeLang, hasAdminPassword, onComple
     }
     setBusy(true);
     try {
-      await api.initAdmin(password, lang);
+      await api.initAdmin(password, lang, adminUsername.trim() || undefined);
       setStep(2);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed');
@@ -314,6 +315,19 @@ export function SetupWizardPage({ lang, onChangeLang, hasAdminPassword, onComple
                     className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm"
                   />
                 </div>
+              </div>
+
+              <div>
+                <label className="block text-xs font-medium mb-1.5">{t.wizard.adminUsernameLabel}</label>
+                <input
+                  type="text"
+                  dir="ltr"
+                  placeholder="09123456789"
+                  value={adminUsername}
+                  onChange={(e) => setAdminUsername(e.target.value)}
+                  className="w-full max-w-sm px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-mono"
+                />
+                <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">{t.wizard.adminUsernameHint}</p>
               </div>
 
               <div className="pt-2 flex justify-end">
@@ -590,6 +604,12 @@ export function SetupWizardPage({ lang, onChangeLang, hasAdminPassword, onComple
                 </div>
               )}
 
+              {!dbTest?.permissions?.isReadyForRuntime && (
+                <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-xs text-amber-800 dark:text-amber-200">
+                  {t.wizard.tableRequiredWarning}
+                </div>
+              )}
+
               <div className="pt-2 flex justify-between">
                 <button
                   type="button"
@@ -601,7 +621,8 @@ export function SetupWizardPage({ lang, onChangeLang, hasAdminPassword, onComple
                 <button
                   type="button"
                   onClick={() => setStep(5)}
-                  className="px-5 py-2 rounded-xl bg-[#00a8e8] hover:bg-[#0284c7] text-white text-sm font-semibold cursor-pointer"
+                  disabled={!dbTest?.permissions?.isReadyForRuntime}
+                  className="px-5 py-2 rounded-xl bg-[#00a8e8] hover:bg-[#0284c7] text-white text-sm font-semibold disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {t.common.next}
                 </button>

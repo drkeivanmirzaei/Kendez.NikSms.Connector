@@ -107,6 +107,76 @@ public static class AuthEndpoints
             return Results.Ok(new { success = true });
         }).AddEndpointFilter(new AdminAuthEndpointFilter());
 
+        group.MapGet("/recovery/options", async (
+            PasswordRecoveryService recoveryService,
+            CancellationToken ct) =>
+        {
+            var options = await recoveryService.GetOptionsAsync(ct).ConfigureAwait(false);
+            return Results.Ok(options);
+        });
+
+        group.MapPost("/recovery/request", async (
+            RecoveryRequestCodeRequest request,
+            HttpContext httpContext,
+            AdminSessionService sessionService,
+            PasswordRecoveryService recoveryService,
+            CancellationToken ct) =>
+        {
+            var clientIp = AdminSessionService.GetClientIp(httpContext);
+            if (sessionService.IsLoginLockedOut(clientIp, out var retryAfter))
+            {
+                httpContext.Response.Headers["Retry-After"] = retryAfter.ToString();
+                return Results.Json(
+                    new { error = "Too many failed attempts. Try again later.", retryAfterSeconds = retryAfter },
+                    statusCode: StatusCodes.Status429TooManyRequests);
+            }
+
+            if (request is null || string.IsNullOrWhiteSpace(request.Method))
+                return Results.BadRequest(new { error = "Recovery method is required." });
+
+            var result = await recoveryService.RequestCodeAsync(request.Method, ct).ConfigureAwait(false);
+            if (!result.Success)
+                return Results.BadRequest(new { error = result.ErrorMessage ?? "Failed to initiate password recovery." });
+
+            return Results.Ok(result);
+        });
+
+        group.MapPost("/recovery/confirm", async (
+            RecoveryConfirmRequest request,
+            HttpContext httpContext,
+            AdminSessionService sessionService,
+            PasswordRecoveryService recoveryService,
+            CancellationToken ct) =>
+        {
+            var clientIp = AdminSessionService.GetClientIp(httpContext);
+            if (sessionService.IsLoginLockedOut(clientIp, out var retryAfter))
+            {
+                httpContext.Response.Headers["Retry-After"] = retryAfter.ToString();
+                return Results.Json(
+                    new { error = "Too many failed attempts. Try again later.", retryAfterSeconds = retryAfter },
+                    statusCode: StatusCodes.Status429TooManyRequests);
+            }
+
+            if (request is null || string.IsNullOrWhiteSpace(request.Method))
+                return Results.BadRequest(new { error = "Recovery method is required." });
+
+            var result = await recoveryService.ConfirmResetAsync(
+                request.Method,
+                request.Code,
+                request.NewPassword,
+                ct).ConfigureAwait(false);
+
+            if (!result.Success)
+            {
+                if (result.IsInvalidCode)
+                    sessionService.RecordFailedLogin(clientIp);
+                return Results.BadRequest(new { error = result.ErrorMessage ?? "Password reset failed." });
+            }
+
+            sessionService.ClearFailedLogins(clientIp);
+            return Results.Ok(new { success = true });
+        });
+
         return app;
     }
 }

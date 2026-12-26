@@ -122,16 +122,32 @@ public static class MessagesAndDiagnosticsEndpoints
                     apiRes.ErrorMessage));
             }
 
-            var outboxId = await ctx.Repository.InsertTestMessageAsync(
-                normalizedPhone,
-                request.MessageText,
-                string.IsNullOrWhiteSpace(request.SenderNumber) ? null : request.SenderNumber.Trim(),
-                request.IsOtp,
-                "connector-test-ui",
-                DateTime.UtcNow,
-                ct).ConfigureAwait(false);
+            try
+            {
+                var outboxId = await ctx.Repository.InsertTestMessageAsync(
+                    normalizedPhone,
+                    request.MessageText,
+                    string.IsNullOrWhiteSpace(request.SenderNumber) ? null : request.SenderNumber.Trim(),
+                    request.IsOtp,
+                    "connector-test-ui",
+                    DateTime.UtcNow,
+                    ct).ConfigureAwait(false);
 
-            return Results.Ok(new TestSmsResponse(true, "outbox", outboxId, null, null, null));
+                return Results.Ok(new TestSmsResponse(true, "outbox", outboxId, null, null, null));
+            }
+            catch (Exception ex)
+            {
+                var isMissingTable = ex.Message.Contains("Invalid object name", StringComparison.OrdinalIgnoreCase)
+                    || ex.Message.Contains("does not exist", StringComparison.OrdinalIgnoreCase)
+                    || ex.Message.Contains("no such table", StringComparison.OrdinalIgnoreCase)
+                    || ex.Message.Contains("doesn't exist", StringComparison.OrdinalIgnoreCase);
+
+                var message = isMissingTable
+                    ? $"جدول Outbox ({ctx.Repository.GetSqlTransparency().QualifiedTable}) روی دیتابیس یافت نشد. ابتدا جدول را از بخش شفافیت SQL و DBA بسازید."
+                    : $"خطا در درج پیامک تست در دیتابیس: {ex.Message}";
+
+                return Results.BadRequest(new { error = message });
+            }
         });
 
         admin.MapGet("/sql-transparency", async (
@@ -179,6 +195,8 @@ public static class MessagesAndDiagnosticsEndpoints
             {
                 if (!string.IsNullOrWhiteSpace(request.UiLanguage))
                     c.UiLanguage = SetupEndpoints.NormalizeLanguage(request.UiLanguage);
+                if (request.AdminUsername is not null)
+                    c.AdminUsername = request.AdminUsername.Trim();
 
                 if (!string.IsNullOrWhiteSpace(request.ApiBaseUrl))
                     c.NikSms.ApiBaseUrl = request.ApiBaseUrl.Trim();

@@ -11,6 +11,7 @@ using NikSms.Connector.Data.Dialects;
 using NikSms.Connector.Data.Repositories;
 using NikSms.Connector.Host.Api;
 using NikSms.Connector.Host.Security;
+using NikSms.Connector.Host.Services;
 using NikSms.Connector.Host.Workers;
 using NikSms.Connector.Host.Workers.Orchestration;
 using NikSms.Connector.Host.Workers.Processors;
@@ -83,7 +84,23 @@ builder.Services.AddHttpClient<INikSmsApiClient, NikSmsApiClient>(client =>
     client.Timeout = TimeSpan.FromSeconds(30);
 });
 
+builder.Services.AddHttpClient("SelfUpdate", client =>
+{
+    client.Timeout = TimeSpan.FromMinutes(3);
+});
 builder.Services.AddSingleton<AdminSessionService>();
+builder.Services.AddSingleton<PasswordRecoveryService>(sp => new PasswordRecoveryService(
+    dataDirectory,
+    sp.GetRequiredService<IConfigStore>(),
+    sp.GetRequiredService<ISecretProtector>(),
+    sp.GetRequiredService<INikSmsApiClient>(),
+    sp.GetRequiredService<AdminSessionService>(),
+    sp.GetRequiredService<ILogger<PasswordRecoveryService>>()));
+builder.Services.AddSingleton<SelfUpdateService>(sp => new SelfUpdateService(
+    appVersion,
+    dataDirectory,
+    sp.GetRequiredService<IHttpClientFactory>(),
+    sp.GetRequiredService<ILogger<SelfUpdateService>>()));
 builder.Services.AddSingleton<WorkerOrchestrator>();
 builder.Services.AddSingleton<RuntimeMetricsTracker>();
 builder.Services.AddSingleton<ConnectorRuntimeContext>();
@@ -115,6 +132,7 @@ app.MapAuthEndpoints();
 app.MapSetupEndpoints();
 app.MapDashboardAndWorkerEndpoints();
 app.MapMessagesAndDiagnosticsEndpoints();
+app.MapSystemUpdateEndpoints();
 
 app.MapFallback(async (HttpContext httpContext) =>
 {
