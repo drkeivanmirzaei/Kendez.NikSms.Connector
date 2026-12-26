@@ -70,10 +70,15 @@ jobs:
             artifacts/nuget/*.nupkg
 
       - name: Push NuGet Global Tool
-        if: ${{ secrets.NUGET_API_KEY != '' }}
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
         run: |
+          if [ -z "$NUGET_API_KEY" ]; then
+            echo "NUGET_API_KEY secret is not configured; skipping NuGet push."
+            exit 0
+          fi
           dotnet nuget push "artifacts/nuget/*.nupkg" \
-            --api-key "${{ secrets.NUGET_API_KEY }}" \
+            --api-key "$NUGET_API_KEY" \
             --source https://api.nuget.org/v3/index.json \
             --skip-duplicate
 
