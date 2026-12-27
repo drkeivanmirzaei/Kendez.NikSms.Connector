@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: ${NIKSMS_CONNECTOR_IMAGE:-ghcr.io/kendez/niksms-connector:latest}
+    image: ${NIKSMS_CONNECTOR_IMAGE:-ghcr.io/drkeivanmirzaei/niksms-connector:latest}
     container_name: niksms-connector
     restart: unless-stopped
     ports:
