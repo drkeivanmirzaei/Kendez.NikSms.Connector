@@ -46,11 +46,11 @@ public sealed class WorkerSettings
     public int PtpBatchSize { get; set; } = 20;
     public int StatusBatchSize { get; set; } = 100;
 
-    public int SingleRps { get; set; } = 14;
-    public int OtpRps { get; set; } = 14;
-    public int GroupRps { get; set; } = 14;
-    public int PtpRps { get; set; } = 8;
-    public int InquiryRps { get; set; } = 20;
+    public int SingleRps { get; set; } = 31;
+    public int OtpRps { get; set; } = 31;
+    public int GroupRps { get; set; } = 22;
+    public int PtpRps { get; set; } = 13;
+    public int InquiryRps { get; set; } = 72;
 
     public int LeaseSeconds { get; set; } = 60;
     public int DeliveryInitialDelaySeconds { get; set; } = 20;
