@@ -18,7 +18,6 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>niksms-connector</AssemblyName>
     <Version>1.3.1</Version>
-    <InformationalVersion>1.0.0</InformationalVersion>
     <GenerateEmbeddedFilesManifest>true</GenerateEmbeddedFilesManifest>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
